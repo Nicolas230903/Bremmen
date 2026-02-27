@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movimientos Cuenta Corriente</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            margin: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+            header img {
+                max-width: 100px; /* Ajusta el tamaño de la imagen */
+                max-height: 100px;
+                margin-bottom: 10px;
+            }
+
+            header h1 {
+                font-size: 18px;
+                margin: 5px 0;
+            }
+
+            header p {
+                margin: 2px 0;
+            }
+
+        .details {
+            margin-bottom: 20px;
+        }
+
+            .details p {
+                margin: 5px 0;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!--<img src="[LogoPath]" alt="Logo de la Empresa" />-->
+        <h1>Movimientos Cuenta Corriente</h1>
+        <p>Markbal Company</p>
+        <p>Email: contact@markbal.com | WhatsApp: +123456789</p>
+        <p>Banfield, Buenos Aires, Argentina</p>
+    </header>
+
+    <div class="details">
+        <p><strong>Fecha:</strong> [Fecha]</p>
+        <p><strong>Cliente:</strong> [Insert Client Information]</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Fecha Registro</th>
+                <th>Descripción</th>
+                <th>Monto Total</th>
+                <th>Monto Abonado</th>
+                <th>Saldo Pendiente</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Aquí se insertarán las filas dinámicamente -->
+            [TableRows]
+        </tbody>
+    </table>
+
+</body>
+</html>

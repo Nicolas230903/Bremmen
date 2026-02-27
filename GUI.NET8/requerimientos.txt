@@ -1,0 +1,11 @@
+descargar cuenta corriente un excel, pdf
+producto, sacar despachante y cargar excel
+otra cuenta corriente
+archivos en servicio local, descripcion 
+venta descripcion
+pdf presupuesto y en ventas
+en presupuesto cargar pdf que ellos hacen
+en servicio local sacar posaran y poner agencia
+reportes solo admin
+fecha de salida y llegada en venta
+en presupuesto detalle para cargar 3 pdf

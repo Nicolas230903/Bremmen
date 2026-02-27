@@ -1,0 +1,14 @@
+{
+  "TemplateName": null,
+  "PageSize": "A4",
+  "Blocks": [
+    {
+      "Id": "5f176fa3-830d-4b62-9691-9bec3e90ef08",
+      "Type": "Text",
+      "X": 135,
+      "Y": 25,
+      "Width": 297,
+      "Height": 30
+    }
+  ]
+}

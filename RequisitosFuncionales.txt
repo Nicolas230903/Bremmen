@@ -1,0 +1,32 @@
+Clientes: Lista de precios, formas de pago, Vencimientos de las formas de pago, 
+cheques, la parte de cheques 
+
+Calcular los costos de producción, los vendedores, Vendedores, 
+
+Compras:
+
+Stock de tres puntos Verde,amarillo y rojo con alerta.
+Cuentas corrientes, con plazos marcar tope de fecha de vencimiento
+
+cheques a terceros, cheques propios, en ventas que traiga stock en verde y amarillo que son los que tengo
+
+
+presupuesto o remito, pasa a factura, 
+
+
+comprobantes, los vendedores no son los mismos usuarios.
+Lista de precios para los clientes y descuentos.
+
+
+
+calcular el desperdicio de los materiales, en la factura(SI SE PUEDE AVERIGUAR).
+
+VENTAS 
+
+
+UNA VEZ POR MES, CONTEO TOTAL DE PRODUCTOS EN EL MES DE TOTAL DE TELAS 
+
+agregar proforma con cargad de stock directo
+
+proforma, factura, presupuesto
+

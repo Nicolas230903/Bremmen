@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>D:\GabrielVACA\GUI.NET8\Properties\PublishProfiles\FolderProfile1.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="EditorPDF\FrmEditarTabla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditorPDF\FrmEditarTexto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditorPDF\FrmPropiedadesPDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="fmr_Inicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCuentaCorienteCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCuentaCorrienteGastos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCuentaCorrienteProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCuentaCorrienteRevendedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDetalleComprobantes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmGastos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmListaPrecios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmNotaCredito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmNotaDebito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmReportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmVendedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmVentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_AfipConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Cheques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Clientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Compras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_CuentaCorrienteProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_CuentasCorrientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_DepositarCheque.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Deposito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_DetalleCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_DetallesPrespuestos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Empresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_ListaPrecio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_MercadoPagoConf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_MovimientosCheque.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_NotaCredito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_NotaDebito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_NuevoChequePropio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_NuevoChequeTercero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_PagarProveedorConCheque.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Presupuesto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Productos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Proveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Recibo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_ReciboPago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Reportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_RetirarEfectivoCheque.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Rubros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_Venta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_Whatsapp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\frmArqueoCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\FrmCargando.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\frm_ConfirmarPago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\Frm_ReimprimirBarras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_ExportarExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_formaPago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_ImportarPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_Presentaciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_ProductoRapido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_Productos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_SeleccionarVentaPendiente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Modales\md_SeleccionComprasPendientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reportes\frm_ReportCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reportes\frm_ReportVentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reportes\frm_ReportVentasPorCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup />
+</Project>
